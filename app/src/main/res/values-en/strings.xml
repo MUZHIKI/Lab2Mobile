@@ -1,0 +1,20 @@
+<resources>
+    <string name="app_name">Art Space</string>
+    <string name="button_previous">Previous</string>
+    <string name="button_next">Next</string>
+
+    <!-- Artwork 1 -->
+    <string name="art_title_1">Ship in a Stormy Sea</string>
+    <string name="art_artist_1">Ivan Aivazovsky</string>
+    <string name="art_year_1">1887</string>
+
+    <!-- Artwork 2 -->
+    <string name="art_title_2">The Last Day of Pompeii</string>
+    <string name="art_artist_2">Karl Bryullov</string>
+    <string name="art_year_2">1833</string>
+
+    <!-- Artwork 3 -->
+    <string name="art_title_3">Alyonushka</string>
+    <string name="art_artist_3">Viktor Vasnetsov</string>
+    <string name="art_year_3">1881</string>
+</resources>
